@@ -21,4 +21,4 @@ FEATURES INCLUDED:
 3. Enquiry form / cart enquiry opens the original Wrapped Luxury Instagram profile and copies a correctly formatted message. If copying is unavailable, the message is shown for manual copying.
 
 NOTE:
-The Instagram page could not be fetched directly because Instagram throttled access, so the logo is cropped from the profile screenshot you provided. Prices shown are sample catalogue prices and can be edited in script.js. Jewellery bouquet uses an external Unsplash photo; it needs an internet connection. All other displayed product photos are your exact supplied images. Cart contents are stored locally in the current browser and are not sent to a server.
+The Instagram page could not be fetched directly because Instagram throttled access, so the logo is cropped from the profile screenshot you provided. Prices shown are sample catalogue prices and can be edited in script.js. Product photos, including the jewellery and Buldak bouquets, are stored locally in assets. Cart contents are stored locally in the current browser and are not sent to a server.

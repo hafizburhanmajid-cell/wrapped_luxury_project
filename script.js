@@ -5,7 +5,10 @@ const products = [
   { id: "midnight", name: "Midnight Surprise Set", category: "Midnight deals", price: 4500, image: "assets/midnight-deal.jpg", desc: "A celebration-ready pairing for a special midnight moment." },
   { id: "plush", name: "The Sweetest Custom Hamper", category: "Customised", price: 3500, image: "assets/customised-hamper.jpg", desc: "A personalised mix of plushies, treats and keepsake details." },
   { id: "choco", name: "Chocolate Bouquet", category: "Chocolate bouquets", price: 2099, image: "assets/chocolate-bouquet.jpg", desc: "A pretty chocolate arrangement for your favourite person." },
-  { id: "jewellery", name: "Jewellery Bloom Bouquet", category: "Jewellery bouquets", price: 2799, image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85", desc: "A delicate jewellery-inspired gift arrangement. Final pieces can be customised." },
+  { id: "jewellery", name: "Blush Pink Jewellery Bouquet", category: "Jewellery bouquets", price: 2799, image: "assets/pink_jewellery_bouquet.png", desc: "A blush-wrapped bouquet with pearl details, bangles and jewellery pieces." },
+  { id: "eid-jewellery", name: "Eid Gold & Pearl Jewellery Bouquet", category: "Jewellery bouquets", price: 3299, image: "assets/eid_jewellery_bouquet.png", desc: "An Eid-ready bouquet featuring gold-toned jewellery and pearl bangles." },
+  { id: "purple-jewellery", name: "Purple Jewellery & Treats Bouquet", category: "Jewellery bouquets", price: 3499, image: "assets/purple_jewellery_gift_bouquet.png", desc: "A purple gift bouquet pairing jewellery and sweet treats." },
+  { id: "buldak", name: "Pink Buldak Noodle Bouquet", category: "Bouquets", price: 2499, image: "assets/pink_buldak_noodle_bouquet.png", desc: "A playful pink bouquet filled with Buldak Carbonara noodles." },
   { id: "candy", name: "Candy Crush Bouquet", category: "Candy bouquets", price: 2299, image: "assets/snack-bouquet.jpg", desc: "A colourful treat bouquet made around their favourite snacks." },
   { id: "rose", name: "Rose & Cake Celebration", category: "Midnight deals", price: 4999, image: "assets/midnight-deal.jpg", desc: "A romantic celebration combination with roses and cake." }
 ];
