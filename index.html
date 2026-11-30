@@ -1,0 +1,51 @@
+git <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wrapped Luxury — thoughtfully wrapped gift bouquets and hampers in Multan.">
+  <title>Wrapped Luxury | Thoughtfully Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/wrapped-luxury-logo.jpg" alt="Wrapped Luxury original logo"><span>WRAPPED <b>LUXURY</b><small>THOUGHTFULLY WRAPPED, BEAUTIFULLY YOURS</small></span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav"><a class="active" href="index.html">Home</a><a href="collections.html">Collections</a><a href="cart.html">Your Cart <span class="cart-count">0</span></a><a href="enquiry.html">Enquiry</a></nav>
+  <a class="header-cta" href="enquiry.html">Create a gift ↗</a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">THE ART OF GIFTING · MULTAN</p>
+      <h1>Make every moment<br><em>feel unforgettable.</em></h1>
+      <p class="hero-text">Thoughtfully curated bouquets and hampers, made personal with the little details that mean everything.</p>
+      <div class="hero-actions"><a class="btn btn-dark" href="collections.html">Explore collections <span>↗</span></a><a class="text-link" href="enquiry.html">Create something custom</a></div>
+      <div class="hero-note"><span>✳</span> Made with love. Wrapped with intention.</div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-frame"><img src="assets/snack-bouquet.jpg" alt="Customised purple snack bouquet with photographs"></div>
+      <div class="floating-note"><span>01 /</span> A gift that feels like you.</div>
+      <div class="round-stamp">MADE<br>WITH<br>LOVE ✳</div>
+    </div>
+  </section>
+  <section class="intro-strip"><span>PERSONALISED GIFTS</span><i>✳</i><span>BOUQUETS & HAMPERS</span><i>✳</i><span>BASED IN MULTAN</span><i>✳</i><span>MADE FOR YOUR MOMENTS</span></section>
+  <section class="section-pad">
+    <div class="section-heading"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>Find your kind of <em>special.</em></h2></div><a class="text-link" href="collections.html">View all collections ↗</a></div>
+    <div class="category-grid">
+      <a class="category-tile tile-large" href="collections.html#bouquets"><img src="assets/snack-bouquet.jpg" alt="Snack bouquet"><span>01 / BOUQUETS</span></a>
+      <a class="category-tile" href="collections.html#hampers"><img src="assets/birthday-hamper.jpg" alt="Birthday hamper"><span>02 / HAMPERS</span></a>
+      <a class="category-tile" href="collections.html#midnight"><img src="assets/midnight-deal.jpg" alt="Midnight celebration gift"><span>03 / MIDNIGHT DEALS</span></a>
+      <a class="category-tile" href="collections.html#candy"><img src="assets/chocolate-bouquet.jpg" alt="Chocolate bouquet"><span>04 / CANDY BOUQUETS</span></a>
+    </div>
+  </section>
+  <section class="feature-band"><div><p class="eyebrow">NOT JUST A GIFT</p><h2>It's the thought<br>they'll <em>remember.</em></h2></div><p>From favourite snacks to sweet surprises, tell us what you have in mind. We'll help turn it into a gift worth keeping.</p><a class="btn btn-light" href="enquiry.html">Let's personalise it ↗</a></section>
+  <section class="section-pad featured-products">
+    <div class="section-heading"><div><p class="eyebrow">THE WRAPPED EDIT</p><h2>Made to make them smile.</h2></div><a class="text-link" href="collections.html">Shop the edit ↗</a></div>
+    <div class="product-grid" id="featuredProducts"></div>
+  </section>
+</main>
+<footer class="footer"><div class="footer-brand">WRAPPED <b>LUXURY</b><small>THOUGHTFULLY WRAPPED, BEAUTIFULLY YOURS</small></div><p>Little details. Big feelings.</p><div><a href="https://www.instagram.com/wrapped.luxury_/" target="_blank" rel="noopener">Instagram ↗</a><span>© <span id="year"></span> Wrapped Luxury</span></div></footer>
+<script src="script.js"></script>
+</body></html>
